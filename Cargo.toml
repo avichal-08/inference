@@ -1,0 +1,4 @@
+[workspace]
+members = ["crates/cpu-kernels"]
+exclude = ["crates/cuda-kernels"]
+resolver = "3"

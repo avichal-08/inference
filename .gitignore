@@ -1,0 +1,9 @@
+target/
+/rust-os-lab/
+*.safetensors
+*.gguf
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+
+/local-notes/
