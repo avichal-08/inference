@@ -1,6 +1,4 @@
-/// Adds matching elements and writes into a caller-provided output buffer.
-///
-/// Panics if the three slice lengths differ.
+/// panics if the slice lengths differ.
 pub fn vector_add(left: &[f32], right: &[f32], output: &mut [f32]) {
     assert_eq!(left.len(), right.len(), "input lengths must match");
     assert_eq!(left.len(), output.len(), "output length must match");
